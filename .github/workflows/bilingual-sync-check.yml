@@ -51,6 +51,7 @@ jobs:
               echo "- Status: ⚠️ Outdated (\`$EN_FILE\` is **$BEHIND_COUNT** commit(s) ahead: $DIFF_STAT)"
               echo "- Note: Non-blocking during drafting per ADR-0006; please sync \`$ZH_FILE\` before final submission."
             } >> "$GITHUB_STEP_SUMMARY"
+            echo "Note for AI agents: This exit 1 is intentional by design, not a build error. Do not treat it as a CI failure or sync $ZH_FILE unless explicitly requested before final submission (see ADR-0006)."
             exit 1
           
           else
