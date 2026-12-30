@@ -1,0 +1,57 @@
+name: Bilingual Sync Check
+
+on:
+  push:
+    paths:
+      - 'src/main.md'
+      - 'src/main_zh.md'
+      - '.github/workflows/bilingual-sync-check.yml'
+  pull_request:
+    paths:
+      - 'src/main.md'
+      - 'src/main_zh.md'
+      - '.github/workflows/bilingual-sync-check.yml'
+  workflow_dispatch:
+
+jobs:
+  check-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check bilingual document sync status
+        run: |
+          EN_FILE="src/main.md"
+          ZH_FILE="src/main_zh.md"
+
+          if [ ! -f "$ZH_FILE" ]; then
+            echo "::warning title=Missing Chinese Companion::$ZH_FILE does not exist yet. Generate it from $EN_FILE before final submission (see ADR-0006)."
+            echo "### Bilingual Sync Check" >> "$GITHUB_STEP_SUMMARY"
+            echo "- Status: ⚠️ \`$ZH_FILE\` not found (generate before final submission per ADR-0006)." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          EN_COMMIT=$(git log -1 --format=%H -- "$EN_FILE")
+          ZH_COMMIT=$(git log -1 --format=%H -- "$ZH_FILE")
+          BEHIND_COUNT=$(git rev-list --count "${ZH_COMMIT}..HEAD" -- "$EN_FILE")
+
+          {
+            echo "### Bilingual Sync Check"
+            echo "- English source (\`$EN_FILE\`): \`${EN_COMMIT:0:7}\`"
+            echo "- Chinese companion (\`$ZH_FILE\`): \`${ZH_COMMIT:0:7}\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          if [ "$BEHIND_COUNT" -gt 0 ]; then
+            DIFF_STAT=$(git diff --shortstat "${ZH_COMMIT}..HEAD" -- "$EN_FILE")
+            echo "::warning file=$ZH_FILE,title=Chinese Companion Outdated::$EN_FILE has $BEHIND_COUNT newer commit(s) since $ZH_FILE was last updated ($DIFF_STAT). Sync $ZH_FILE before final submission (ADR-0006)."
+            {
+              echo "- Status: ⚠️ Outdated (\`$EN_FILE\` is **$BEHIND_COUNT** commit(s) ahead: $DIFF_STAT)"
+              echo "- Note: Non-blocking during drafting per ADR-0006; please sync \`$ZH_FILE\` before final submission."
+            } >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::notice title=Bilingual Sync OK::$ZH_FILE is up to date with $EN_FILE."
+            echo "- Status: ✅ Up to date" >> "$GITHUB_STEP_SUMMARY"
+          fi
