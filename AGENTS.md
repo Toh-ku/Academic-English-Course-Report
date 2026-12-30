@@ -6,7 +6,8 @@
 
 ## 1. 工作区结构
 
-- `src/main.md`：英文课程论文主稿（唯一正文源文件）。
+- `src/main.md`：英文课程论文主稿（唯一正文源文件；日常 AI 操作仅针对此文件）。
+- `src/main_zh.md`：中文对照附属稿（不作为日常维护对象，仅在最终提交前由 `src/main.md` 翻译生成）。
 - `src/images/`：论文配图（`figure1.png`–`figure3.png`）。
 - `docs/adr/`：决策文档记录目录（Architecture / Academic Decision Records）。
   - `docs/adr/README.md`：ADR 索引、编号与状态规范。

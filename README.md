@@ -13,7 +13,7 @@
 ```text
 .
 ├── src/
-│   ├── main.md          # 英文课程论文主稿（唯一正文源文件）
+│   ├── main.md          # 英文课程论文主稿（唯一正文源文件；终稿阶段据此生成中文对照稿 main_zh.md）
 │   └── images/          # 论文配图（figure1.png–figure3.png）
 ├── docs/
 │   ├── glossary.md      # 全文统一术语表与统计/符号规范

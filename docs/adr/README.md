@@ -27,3 +27,4 @@
 | `0003` | [论文专业术语严格遵从 `docs/glossary.md` 单一标准](./0003-enforce-glossary-terminology.md) | `Accepted` | 2026-12-30 | `src/main.md` / `docs/glossary.md` |
 | `0004` | [文章严格遵守 APA 第七版（APA 7th）引用与参考文献格式](./0004-strict-apa7-citation-format.md) | `Accepted` | 2026-12-30 | `src/main.md` / 引用与参考文献 |
 | `0005` | [精简并规范论文小标题，消除碎片化、重复与空泛模板标题](./0005-concise-informative-subheadings.md) | `Accepted` | 2026-12-30 | `src/main.md` / 标题层级与结构 |
+| `0006` | [以 `src/main.md` 为唯一英文主稿，仅在最终提交前翻译生成中文附属稿 `src/main_zh.md`](./0006-english-source-chinese-companion.md) | `Accepted` | 2026-12-30 | `src/main.md` / `src/main_zh.md` |
