@@ -51,6 +51,8 @@ jobs:
               echo "- Status: ⚠️ Outdated (\`$EN_FILE\` is **$BEHIND_COUNT** commit(s) ahead: $DIFF_STAT)"
               echo "- Note: Non-blocking during drafting per ADR-0006; please sync \`$ZH_FILE\` before final submission."
             } >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          
           else
             echo "::notice title=Bilingual Sync OK::$ZH_FILE is up to date with $EN_FILE."
             echo "- Status: ✅ Up to date" >> "$GITHUB_STEP_SUMMARY"
