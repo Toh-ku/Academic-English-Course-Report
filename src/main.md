@@ -92,7 +92,7 @@ Because no complete sampling frame of eligible students existed, we relied on co
 
 ### Instruments and Measurement
 
-Table 1 outlines the four sections of the questionnaire analyzed here. Part A verified eligibility and anchored all later ratings to one selected course and the student’s primary AI tool, including its product name and, when known, its model or version. Parts B through D assessed the three core constructs on five-point Likert scales.
+Table 1 outlines the four sections of the questionnaire analyzed here (see the Appendix for the full Chinese questionnaire). Screening items (S1–S4) verified eligibility and informed consent, and Part A anchored all later ratings to one selected course and the student’s primary AI tool, including its product name and, when known, its model or version. Parts B through D assessed the three core constructs on five-point Likert scales.
 
 **Table 1**
 
@@ -259,7 +259,7 @@ Consider a chatbot that claims a recursive function terminates for every nonnega
 
 Several limitations bound these findings. Convenience and snowball sampling at a single university may have attracted students with stronger interest in generative AI, limiting generalizability. Self-reports are also vulnerable to recall error and social desirability, so respondents may overstate how often they check AI explanations. Measuring all three constructs in one questionnaire can inflate shared-method covariance, and the cross-sectional design cannot establish whether information verification precedes or follows cognitive trust. Because the confidence interval for the indirect association included zero as well as positive values, a small indirect link cannot be ruled out.
 
-Although the information verification scale captured how often students consulted independent sources, it did not record which sources they used, what barriers deterred checking, or whether their checks caught errors. Pairing frequency ratings with direct observation of verification strategies and error detection would clarify how checking works in practice.
+Although the information verification scale captured how often students consulted independent sources, the present analysis did not examine which sources they used, what barriers deterred checking, or whether their checks caught errors. Pairing frequency ratings with direct observation of verification strategies and error detection would clarify how checking works in practice.
 
 Measurement limitations also warrant caution. Because the third eigenvalue barely exceeded the parallel analysis threshold and primary loadings alone do not rule out cross-loadings, a separate sample is needed to test factor distinctiveness more rigorously. In addition, adapting English items into Chinese leaves their equivalence to the source instruments uncertain.
 
@@ -326,3 +326,129 @@ Schober, P., Boer, C., & Schwarte, L. A. (2018). Correlation coefficients: Appro
 Singh, H., Tayarani-Najaran, M.-H., & Yaqoob, M. (2023). Exploring computer science students’ perception of ChatGPT in higher education: A descriptive and correlation study. *Education Sciences, 13*(9), Article 924. https://doi.org/10.3390/educsci13090924
 
 Zhang, Y., Liao, Q. V., & Bellamy, R. K. E. (2020). Effect of confidence and explanation on accuracy and trust calibration in AI-assisted decision making. In M. Hildebrandt, C. Castillo, L. E. Celis, S. Ruggieri, L. Taylor, & G. Zanfir-Fortuna (Eds.), *Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency* (pp. 295–305). Association for Computing Machinery. https://doi.org/10.1145/3351095.3372852
+
+---
+
+## Appendix
+
+### Survey Questionnaire (Original Chinese Version)
+
+*Note.* The questionnaire was administered in Chinese as reproduced below. The analyses reported in this paper are based on the screening items (S1–S4) and Parts A through D; Part E collected supplementary items not analyzed in this study.
+
+#### 生成式 AI 与课程概念学习调查问卷
+
+填写时间约 5 分钟 | 请在方框内勾选，填空题请在横线上作答。
+
+本问卷了解同学们如何借助生成式人工智能（AI）理解课程概念。答案没有对错之分，请按自己的实际经历作答。
+
+参与完全自愿，不影响课程成绩。问卷不要求填写姓名、学号或联系方式，结果仅以汇总形式用于课程论文。提交前可随时退出。提交后，我们无法识别并单独撤回您的答卷。
+
+**参与条件与知情同意**
+
+每题单选。以下任一题选“否”，请结束作答。
+
+**S1** 您是否已年满 18 周岁？ ☐ 是  ☐ 否  
+**S2** 您是否自愿参加本次调查？ ☐ 是  ☐ 否  
+**S3** 您目前是否就读于计算机科学或相关专业，如软件工程、人工智能或网络空间安全？ ☐ 是  ☐ 否  
+**S4** 近 4 周，您是否至少用过一次生成式 AI 聊天工具来理解在修课程中的概念？ ☐ 是  ☐ 否
+
+**A 课程与最常使用的 AI 工具**
+
+每题单选或填空。只计算为理解课程概念而使用 AI 的经历。
+
+**A1** 您目前处于哪个学习阶段？  
+☐ 本科一至二年级  ☐ 本科三年级及以上  ☐ 硕士研究生  ☐ 博士研究生
+
+**A2** 近 4 周，您在哪门课上最常用 AI 理解概念？如有并列，选最近一次使用 AI 的课程。只填课程名。＿＿＿＿＿＿＿＿
+
+**A3** 您在这门课上最常使用哪款 AI 工具？如有并列，选最近使用的一款。  
+☐ ChatGPT  ☐ DeepSeek  ☐ 豆包  ☐ Kimi  ☐ 通义千问  ☐ 文心一言  
+☐ Claude  ☐ Gemini  ☐ 其他（请填写）＿＿＿＿＿＿＿＿
+
+**A4** 使用这款工具时，您用的是哪个模型、版本或模式？  
+☐ 知道，界面显示的名称为＿＿＿＿＿＿＿＿。  
+☐ 用过多个，无法确定最常用的是哪一个。  
+☐ 自动选择或界面未显示  ☐ 不知道或不记得
+
+**A5** 近 4 周，您有多少天使用这款工具理解这门课的概念？同一天只算一次。  
+☐ 1–3 天  ☐ 4–7 天  ☐ 8–14 天  ☐ 15–28 天
+
+**A6** 这段时间里，您是否发现过这款工具对这门课的概念解释有误？  
+☐ 发现过  ☐ 没发现过  ☐ 不确定
+
+**您使用这款工具的经历**
+
+请以 A2 的课程和 A3 的工具为准。每行单选。记不清或难以判断时选“无法判断”。
+
+**B 认知信任**
+
+根据近 4 周的经历，您在多大程度上同意以下说法？  
+1 非常不同意  2 不同意  3 既不同意也不反对  4 同意  5 非常同意
+
+| 题项 | 1 | 2 | 3 | 4 | 5 | 无法判断 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **T1** 这款工具对这门课的概念解释通常是准确的。 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| **T2** 这款工具有能力解释这门课所涉及的概念。 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| **T3** 在解释这门课的概念时，这款工具是可靠的。 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| **T4** 总体而言，我信任这款工具对这门课概念的解释。 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+
+**C 信息核验**
+
+近 4 周，在接受这款工具的解释前，您采取以下做法的频率如何？向同一款或另一款 AI 工具追问均不计入。没有做过的行为选 1。  
+1 从不  2 很少  3 有时  4 经常  5 总是
+
+| 题项 | 1 | 2 | 3 | 4 | 5 | 无法判断 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **V1** 我用 AI 回答以外的独立来源核对解释。 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| **V2** 我把解释与教材或老师提供的课程资料作比较。 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| **V3** 我另外查找可靠资料，核对解释是否准确。 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| **V4** 我查阅独立来源，确认解释中的关键说法是否有依据。 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+
+**D 持续使用意愿**
+
+请考虑今后使用同一款工具的打算。您在多大程度上同意以下说法？  
+1 非常不同意  2 不同意  3 既不同意也不反对  4 同意  5 非常同意
+
+| 题项 | 1 | 2 | 3 | 4 | 5 | 无法判断 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **CI1** 我打算继续用这款工具理解这门课的概念。 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| **CI2** 下次在这门课上遇到陌生概念时，我打算再次使用这款工具。 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| **CI3** 下学期，我打算经常用这款工具学习课程内容。 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| **CI4** 今后遇到课程问题时，我打算用这款工具解答其中的大部分问题。 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| **CI5** 我打算继续把它作为学习课程概念的主要工具之一。 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+
+**E 核验渠道与障碍**
+
+请回想近 4 周在上述课程中使用这款工具的经历。E1 至 E3 均可多选。如果选择某题的最后一项，请勿再选该题的其他选项。
+
+**E1** 您实际使用过哪些独立来源来核对这款工具的解释？  
+☐ 讲义、课件或课堂笔记  
+☐ 教材  
+☐ 官方技术文档  
+☐ 学术或教学资源，如论文或高校网站  
+☐ 同学  
+☐ 任课教师或助教  
+☐ 其他来源（请填写）＿＿＿＿＿＿＿＿  
+☐ 我没有使用过独立来源。
+
+**E2** 您是否用过以下方式进一步核对 AI 的解释？（与独立来源分开记录）  
+☐ 请同一款 AI 工具重新解释或检查原来的解释。  
+☐ 向另一款 AI 工具提问，并比较两者的解释。  
+☐ 以上两种方式都没有用过。
+
+**E3** 哪些情况曾使您减少或放弃核验？  
+☐ 核验太费时间。  
+☐ 即使找到了资料，我也很难判断资料的内容是否可靠。  
+☐ 我很难找到可靠的资料。  
+☐ AI 的解释看起来可信。  
+☐ 我觉得这是个常规问题，无需每次核验。  
+☐ 其他原因（请填写）＿＿＿＿＿＿＿＿  
+☐ 我没有遇到核验障碍。
+
+**E4** 选答题  
+请简述一次您核验或没有核验 AI 解释的经历。您当时为什么这样做？请勿填写姓名、其他身份信息或聊天原文。  
+＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿  
+＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿  
+＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿
+
+问卷到此结束，感谢您的参与。
