@@ -12,23 +12,15 @@ University students often question the accuracy of explanations from generative 
 
 ## Introduction
 
-### Using Generative AI to Understand Course Concepts
-
 A student asks a generative artificial intelligence (AI) chatbot why a recursive function terminates. In response, the chatbot traces the calls for one input to show how execution reaches the base case. That trace can be right even when another input loops forever. Treating one example as a general explanation hides the exact condition required for termination, so verifying the claim means comparing it against course materials and checking which inputs it covers.
 
 Generative AI tools let students request extra examples, ask for simpler wording, or inspect code line by line. Although university students value this flexibility, many still question the accuracy of AI explanations (Chan & Hu, 2023). Early reviews of ChatGPT and other large language models in education likewise documented uneven accuracy across subjects, factual errors, and the risk of student overreliance (Kasneci et al., 2023; Lo, 2023). In computer science, that risk is subtle: a program can return the expected result for one test input while the explanation of why it works remains wrong.
-
-### Cognitive Trust and Information Verification
 
 Consulting an AI tool involves two distinct judgments: how well the tool generally explains material in a course, and whether a specific explanation is sound. Trust helps guide reliance when a system is too complex to inspect at every step (Lee & See, 2004). Even after enough experience to view an AI tool as dependable, a student may still need support to judge a new claim.
 
 In this study, cognitive trust refers to a student’s judgment of a primary AI tool’s competence and reliability in explaining course concepts. Information verification refers to checking an AI explanation against an independent source before accepting it. These two constructs need not move together. One student may trust a tool yet routinely compare its explanations against lecture notes, whereas another may doubt an explanation but lack the time or background to verify it. Because both patterns are plausible, cognitive trust alone tells us little about verification frequency.
 
-### Continuance Intention
-
-Whenever an unfamiliar concept comes up next, students must decide whether to return to the same AI tool. Bhattacherjee (2001) defined continuance intention as a user’s plan to keep using an information system after initial experience. Confirming that AI explanations consistently match a textbook gives a student reason to come back, whereas repeatedly correcting flawed explanations can push that decision the other way. Still, measuring verification frequency captures only how often students check, not what each check uncovers.
-
-### Research Gap and Study Purpose
+Beyond evaluating a single explanation, students must decide whether to return to the same AI tool whenever an unfamiliar concept comes up next. Bhattacherjee (2001) defined continuance intention as a user’s plan to keep using an information system after initial experience. Confirming that AI explanations consistently match a textbook gives a student reason to come back, whereas repeatedly correcting flawed explanations can push that decision the other way. Still, measuring verification frequency captures only how often students check, not what each check uncovers.
 
 Prior surveys show that university students use generative AI regularly while remaining skeptical of its accuracy, yet few studies examine cognitive trust, information verification, and continuance intention together inside a specific course. It therefore remains unclear whether students who trust their primary AI tool check AI explanations more or less often, and whether information verification helps account for their plans to keep using it.
 
@@ -82,11 +74,9 @@ Figure 1 summarizes the proposed associations tested in this study.
 
 ## Methods and Materials
 
-### Research Design
+### Research Design and Participants
 
 We used a cross-sectional online survey at one university as part of a supervised course project. This quantitative design allowed us to describe students’ course-specific ratings of cognitive trust, information verification, and continuance intention (RQ1) and to test pairwise and indirect associations among these constructs (RQ2 and RQ3). Because all variables were measured at the same time, the design supports inferences about statistical association rather than temporal order or causality.
-
-### Participants and Sampling
 
 To be eligible, participants had to be at least 18 years old and enrolled in computer science or a related program, such as software engineering, artificial intelligence, or cybersecurity. They also needed to have used a generative AI chatbot at least once in the previous four weeks to understand a concept in a current course.
 
@@ -147,7 +137,7 @@ H4 (the second part of RQ3) was tested with a simple mediation model using PROCE
 
 ## Results
 
-### Analytic Sample and Measurement Checks
+### Sample Screening and Measurement Quality
 
 Of the 170 submissions, 19 were excluded during screening: 9 from outside target programs, 5 reporting no relevant AI use, 2 with missing core scale items, 2 duplicate submissions, and 1 without consent. This screening yielded an analytic sample of 151 students (88.8% retention; Figure 2). All retained records were complete across the 13 scale items, and responses spanned the full 1-to-5 range. Corrected item–total correlations ran from .64 to .78, while Cronbach’s alpha exceeded .80 on every scale, ranging from .83 for information verification to .89 for continuance intention (Table 2).
 
@@ -165,13 +155,13 @@ Sampling adequacy and factorability were well supported: KMO was .86, and Bartle
 
 *Note.* *N* = 151. *M* = mean. *SD* = standard deviation. *Mdn* = median. Q1 and Q3 are the lower and upper quartiles. α denotes Cronbach’s alpha.
 
-### Reported Levels of the Three Constructs
+### Descriptive Statistics
 
 Regarding RQ1, students generally reported positive cognitive trust in their primary AI tool (*M* = 3.65, *Mdn* = 3.75) and strong continuance intention (*M* = 3.57, *Mdn* = 3.60). The middle 50% of scale scores spanned 3.13 to 4.50 for cognitive trust and 3.00 to 4.20 for continuance intention.
 
 Verification frequency was more dispersed (*M* = 3.26, *Mdn* = 3.25). Among the 151 students, 49 (32.5%) scored below 3, 55 (36.4%) scored at least 3 but below 4, and 47 (31.1%) scored 4 or higher. Because the information verification items measured frequency rather than agreement, these scores cannot be compared directly with ratings on the other two scales.
 
-### Pairwise Associations
+### Pairwise and Indirect Associations
 
 Table 3 summarizes the Spearman rank correlations for RQ2 and RQ3. Cognitive trust showed only a weak positive correlation with information verification (ρ = .133, *p* = .104), and its 95% confidence interval included zero, leaving H1 unsupported. By contrast, cognitive trust correlated positively with continuance intention (ρ = .535, *p* < .001), supporting H2. Information verification was also positively correlated with continuance intention (ρ = .220, *p* = .007), which supported H3.
 
@@ -186,8 +176,6 @@ Table 3 summarizes the Spearman rank correlations for RQ2 and RQ3. Cognitive tru
 | H3. Verification–intention | .220 | [.055, .383] | .007 | Yes |
 
 *Note.* *N* = 151. Trust, verification, and intention refer to cognitive trust, information verification, and continuance intention, respectively. CI = confidence interval. Percentile 95% CIs are based on 5,000 bootstrap resamples.
-
-### Indirect Association Through Information Verification
 
 Table 4 presents the unstandardized regression coefficients from the simple mediation model for the second part of RQ3. Whereas the rank correlations in Table 3 capture the ordering of students’ scores, these coefficients express differences in scale points. A path *a* estimate of 0.111, for instance, indicates that a one-point difference in cognitive trust corresponded to an estimated difference of 0.111 points in information verification.
 
@@ -209,29 +197,23 @@ Adjusting for information verification reduced the cognitive trust coefficient o
 
 ## Discussion
 
-### Cognitive Trust and Information Verification in the Same Course
+### Divergence Between Cognitive Trust and Information Verification
 
-Cognitive trust aligned far more closely with continuance intention than with information verification. Students who viewed an AI tool as reliable generally planned to use it again, yet that judgment told us little about how often they checked its explanations.
+Cognitive trust aligned far more closely with continuance intention than with information verification. Consistent with Choudhury and Shamszare’s (2023) finding of a positive link between trust and intended ChatGPT use across general activities, students who viewed a primary AI tool as reliable generally planned to use it again in the selected course. Measuring information verification separately made it possible to distinguish returning to an AI tool from checking a particular explanation, showing that cognitive trust told us little about how often students checked AI explanations.
 
 This divergence becomes clearer when looking at students who reported high cognitive trust. Among the 64 respondents scoring at least 4 on cognitive trust, 10 scored 2.5 or lower on information verification, whereas 25 scored at least 4. Across the analytic sample, the confidence interval for the trust–verification correlation spanned both zero and modest positive values, which helps explain why H1 received little support.
 
-Experimental findings on AI overreliance point to one plausible mechanism. Bansal et al. (2021) found that plausible AI explanations made users more willing to accept recommendations even when they were wrong; in a course setting, a fluent chatbot explanation may similarly discourage students from checking. At the same time, students who trust a tool may bring harder problems to it and thus have more occasions to seek independent evidence. Because we measured neither task difficulty nor students’ ability to spot questionable claims, both accounts remain tentative.
+Experimental findings on AI overreliance point to one plausible mechanism. Bansal et al. (2021) found that plausible AI explanations made users more willing to accept recommendations even when they were wrong, whereas prompting users to weigh evidence can curb overreliance (Buçinca et al., 2021). In a course setting, a fluent chatbot explanation may similarly discourage students from checking. At the same time, students who trust a tool may bring harder problems to it and thus have more occasions to seek independent evidence. Unlike controlled experiments that tracked the accuracy of individual decisions, our survey captured how often students consulted independent sources without measuring task difficulty or testing whether they caught errors, leaving both accounts tentative.
 
-### Comparison With Previous Research
+This distinction between frequency and effectiveness also aligns with prior survey evidence in computing education. Bikanga Ada (2024) found that frequent ChatGPT use and doubts about accuracy were both widespread among computing students. Interpreting our own ratings similarly requires separating how often students check from how effectively they do so. Consulting a textbook can mean checking only a familiar example, overlooking a condition in a definition, or catching a real mistake, yet all three actions can produce the same verification frequency score.
 
-Choudhury and Shamszare (2023) reported a positive link between trust and intended ChatGPT use across general activities, and we observed a parallel association when students focused on a primary AI tool in one selected course. Measuring information verification separately made it possible to distinguish returning to an AI tool from checking a particular explanation.
-
-In a survey of computing students, Bikanga Ada (2024) found that frequent ChatGPT use and doubts about accuracy were both widespread. Interpreting our own ratings similarly requires separating how often students check from how effectively they do so. Consulting a textbook can mean checking only a familiar example, overlooking a condition in a definition, or catching a real mistake, yet all three actions can produce the same verification frequency score.
-
-Controlled experiments have shown that AI explanations can increase acceptance of faulty recommendations (Bansal et al., 2021), while prompting users to weigh evidence can curb overreliance (Buçinca et al., 2021). Unlike those studies, which tracked the accuracy of individual decisions, our survey captured how often students consulted independent sources without testing whether they detected errors.
-
-### Information Verification and Continuance Intention
+### Role of Information Verification in Continuance Intention
 
 The positive correlation between information verification and continuance intention may reflect the practical value students see in being able to check an AI explanation. Alternatively, students who plan to keep using generative AI may simply engage more actively with course materials. Our survey did not measure engagement, perceived usefulness, or satisfaction, even though the latter two constructs anchor Bhattacherjee’s (2001) expectation-confirmation model.
 
 Separating H3 from H4 highlights how the two mediation paths behaved differently. Information verification remained positively associated with continuance intention after adjusting for cognitive trust (*b* = 0.156), yet the trust–verification path was weak (*a* = 0.111), leaving a small indirect product (*ab* = 0.017) whose confidence interval included zero. Even a more precise estimate would not settle temporal order: repeatedly confirming that AI explanations match a textbook could strengthen cognitive trust over time rather than follow from it.
 
-### Implications for Computer Science Teaching
+### Implications for Computer Science Instruction
 
 Taken together, the weak trust–verification link (H1) and the positive association between information verification and continuance intention (H3) carry a clear instructional lesson. Instructors should not assume that students who trust a primary AI tool verify its explanations, nor should they view verification as discouraging productive AI use. Consistent with work on cognitive forcing prompts (Buçinca et al., 2021) and verification against independent sources (Metzger, 2007), brief structured checks can fit directly into existing coursework. Instructors might provide a short passage from a textbook or lecture notes and ask which part supports or contradicts an AI explanation. They should also note that re-querying the same or another chatbot supplies no independent evidence because two models can share the same error.
 

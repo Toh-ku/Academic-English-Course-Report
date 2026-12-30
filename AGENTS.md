@@ -31,29 +31,18 @@
 
 ---
 
-## 3. 当前生效核心约束摘要（以 `docs/adr/` 原文为准）
+## 3. 写作、修改与决策维护规范
 
-| 约束项 | 来源 | 核心要求 |
-| :--- | :--- | :--- |
-| **终稿排版边界** | [ADR-0001](./docs/adr/0001-manual-final-formatting.md) | 不需要 AI 处理 Word/PDF 最终版面排版（封面、字体、行距、三线表磅值、悬挂缩进等由人工在定稿后完成）；AI 专注内容与文本级规范。 |
-| **语言与结构风格** | [ADR-0002](./docs/adr/0002-concise-varied-academic-style.md) | 论文语言保持简单、准确、精炼，不引入生僻炫技词与过度嵌套句式；同时避免句式开头、句长与段落结构单一化或 AI 模板化。 |
-| **专业术语锁定** | [ADR-0003](./docs/adr/0003-enforce-glossary-terminology.md) | 专业术语、核心构念与非因果措辞严格遵从 [`docs/glossary.md`](./docs/glossary.md)；实行“术语表优先、先改表再改文”，严禁为多样性随意替换核心术语。 |
-| **APA 第七版引用** | [ADR-0004](./docs/adr/0004-strict-apa7-citation-format.md) | 文内引用与文末 `References` 严格遵守 APA 7th 文本规范，保持 ≥ 20 篇、字母有序、0 漏引、0 孤立文献，增删引用时双向同步维护。 |
-
----
-
-## 4. 写作、修改与决策维护规范
-
-### 4.1 学术诚信与数据红线
+### 3.1 学术诚信与数据红线
 - 严禁编造、臆测或擅自修改任何样本量、统计值、置信区间、*p* 值、文献作者、年份或 DOI。
 - 横截面问卷设计严禁使用因果越界词（`cause`、`lead to`、`determine`、`prove` 等），统一使用 `association` / `associated with` / `indirect association`。
 - 正文叙述须与表格及 `src/images/` 图表中的数值保持完全一致。
 
-### 4.2 ADR 维护规则
-- 当用户提出新的长期约束、写作风格要求、方法口径调整或协作边界变更时，复制 [`docs/adr/0000-template.md`](./docs/adr/0000-template.md) 在 `docs/adr/` 下按四位序号新增决策文件，并更新 [`docs/adr/README.md`](./docs/adr/README.md) 索引表。
+### 3.2 ADR 维护规则
+- 当用户提出新的长期约束、写作风格要求、方法口径调整或协作边界变更时，复制 [`docs/adr/0000-template.md`](./docs/adr/0000-template.md) 在 `docs/adr/` 下按四位序号新增决策文件，并**仅在 [`docs/adr/README.md`](./docs/adr/README.md) 维护索引表**（不在 `AGENTS.md` 或 `README.md` 重复同步 ADR 列表）。
 - 已确认的 ADR 遵循不可变原则；变更旧决策时新建 ADR 并将旧文档状态改为 `Superseded by ADR-YYYY`。
 
-### 4.3 修改 `src/main.md` 后的自查清单
+### 3.3 修改 `src/main.md` 后的自查清单
 - [ ] 是否严格遵守所有 `Accepted` ADR（尤其是不越权排版、不滥用复杂词、不出现单一句式堆砌）？
 - [ ] 所有专业术语、拼写（美式英语）、标点（半角、en dash、真负号、禁用长破折号 `—`）与统计符号是否完全符合 `docs/glossary.md`？
 - [ ] 文内引用与文末 `References` 是否符合 APA 7th 且双向一一对应？

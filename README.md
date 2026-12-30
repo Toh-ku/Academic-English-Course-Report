@@ -18,16 +18,7 @@
 ├── docs/
 │   ├── glossary.md      # 全文统一术语表与统计/符号规范
 │   ├── ref.md           # 课程论文要求、排版规范与交稿自查手册
-│   └── adr/             # 写作与协作决策记录（ADR-0001–0004）
+│   └── adr/             # 写作与协作决策记录（详见 docs/adr/README.md）
 ├── AGENTS.md            # AI 协作流程与修改前强制约束
 └── README.md            # 项目说明
 ```
-
-## 写作与协作规范
-
-本项目通过 [docs/adr/README.md](./docs/adr/README.md) 记录已生效的核心约定：
-
-- **分工边界（[ADR-0001](./docs/adr/0001-manual-final-formatting.md)）**：Markdown 阶段专注内容、论证与文本级规范；Word/PDF 终稿封面与版面排版在定稿后由人工统一完成。
-- **语言风格（[ADR-0002](./docs/adr/0002-concise-varied-academic-style.md)）**：保持用词平实精炼，同时避免句式与段落结构单一化。
-- **术语统一（[ADR-0003](./docs/adr/0003-enforce-glossary-terminology.md)）**：核心构念、研究方法与非因果表述严格遵从 [docs/glossary.md](./docs/glossary.md)。
-- **引用格式（[ADR-0004](./docs/adr/0004-strict-apa7-citation-format.md)）**：文内引用与文末参考文献严格遵守 APA 第七版（APA 7th）文本规范并保持双向一致。

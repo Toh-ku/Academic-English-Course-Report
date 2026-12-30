@@ -26,3 +26,4 @@
 | `0002` | [论文语言保持简单精炼，同时避免句式与段落结构单一化](./0002-concise-varied-academic-style.md) | `Accepted` | 2026-12-30 | `src/main.md` / 语言风格 |
 | `0003` | [论文专业术语严格遵从 `docs/glossary.md` 单一标准](./0003-enforce-glossary-terminology.md) | `Accepted` | 2026-12-30 | `src/main.md` / `docs/glossary.md` |
 | `0004` | [文章严格遵守 APA 第七版（APA 7th）引用与参考文献格式](./0004-strict-apa7-citation-format.md) | `Accepted` | 2026-12-30 | `src/main.md` / 引用与参考文献 |
+| `0005` | [精简并规范论文小标题，消除碎片化、重复与空泛模板标题](./0005-concise-informative-subheadings.md) | `Accepted` | 2026-12-30 | `src/main.md` / 标题层级与结构 |
