@@ -9,9 +9,9 @@
 
 | 标准术语 | 中文释义 | 唯一允许的派生 / 图表简称 | 禁用变体 | 界定边界 |
 | :--- | :--- | :--- | :--- | :--- |
-| `cognitive trust` | 认知信任 | 图表标签可用 `trust`（*Note.* 须注明指 `cognitive trust`） | `perceived trust`, `general trust`, `trustworthiness`, `emotional trust` | 对单一课程主力工具在解释课程概念上的能力与可靠性判断（4 题，1–5 同意度） |
-| `information verification` | 信息核验 | 强调频率评分时用 `verification frequency`；图表标签可用 `verification`（*Note.* 须注明指 `information verification`） | `fact-checking`, `validation`, `information checking`（作构念名） | 接受 AI 解释前对照独立来源核查的行为（4 题，1–5 频率）；不含向同一或另一聊天机器人追问 |
-| `continuance intention` | 持续使用意愿 | 图表标签可用 `intention`（*Note.* 须注明指 `continuance intention`） | `continued use intention`, `retention intention`, `adoption intention`, `usage intention` | 初次使用后继续使用同一工具学习课程概念的计划（5 题，1–5 同意度）；须与初期采纳 `adoption` 区分 |
+| `cognitive trust` | 认知信任 | 图表标签可用 `trust`（*Note.* 须注明指 `cognitive trust`） | `perceived trust`, `general trust`, `trustworthiness`, `emotional trust` | 对单一课程主力 AI（`main AI`）在解释课程概念上的能力与可靠性判断（4 题，1–5 同意度） |
+| `information verification` | 信息核验 | 强调频率评分时用 `verification frequency`；图表标签可用 `verification`（*Note.* 须注明指 `information verification`） | `fact-checking`, `validation`, `information checking`（作构念名） | 接受 AI 解释前对照独立来源核查的行为（4 题，1–5 频率）；不含向同一或另一 AI 追问 |
+| `continuance intention` | 持续使用意愿 | 图表标签可用 `intention`（*Note.* 须注明指 `continuance intention`） | `continued use intention`, `retention intention`, `adoption intention`, `usage intention` | 初次使用后继续使用同一 AI 学习课程概念的计划（5 题，1–5 同意度）；须与初期采纳 `adoption` 区分 |
 
 ---
 
@@ -20,8 +20,8 @@
 | 类别 | 标准术语 | 中文释义 | 规范用法与禁用变体 |
 | :--- | :--- | :--- | :--- |
 | **技术总称** | `generative artificial intelligence (AI)` | 生成式人工智能 | 摘要与正文首次出现均写全称，后文统一用 `generative AI` 或 `AI`；禁用 `GenAI`, `GAI`, `A.I.` |
-| **锚定工具** | `primary AI tool` | 主力 AI 工具 | 统一指学生在所选课程中最常用的 AI 工具（避免与 `main analysis` 撞词）；禁用 `main AI tool`, `main tool`, `primary tool`, `AI products` |
-| **工具泛称** | `AI tool` / `generative AI chatbot` | AI 工具 / 聊天机器人 | 泛指工具用 `AI tool`；仅强调对话交互场景时用 `generative AI chatbot`（后文可简作 `chatbot`）；具体产品名严格按官方拼写 `ChatGPT` |
+| **锚定工具** | `main AI` | 主力 AI | 统一指学生在所选课程中最常用的 AI（如 `each student’s main AI`、`their main AI`）；禁用 `primary AI tool`, `primary tool`, `main AI tool`, `main tool`, `AI products` |
+| **工具泛称** | `AI` / `generative AI` | AI / 生成式 AI | 正文统一收窄为 `AI` 或 `generative AI`（作主语时用单数谓语，如 `Generative AI lets...`）；禁用 `AI tool`, `AI tools`, `generative AI chatbot`, `chatbot`, `chatbots`；具体产品名严格按官方拼写 `ChatGPT` |
 | **AI 输出** | `AI explanations` | AI 解释 | 核心评价对象统一用 `AI explanations`（强调来源时用 `AI-generated explanations`）；仅指具体可证伪论断时用 `claims`；减少与 `answers`, `replies`, `outputs` 无故混用 |
 | **核验来源** | `independent sources` | 独立来源 | 统一总称（指证据本身时用 `independent evidence`）；具体举例用 `textbooks`, `lecture notes`, `instructor materials`；淘汰 `independent external sources`, `external materials`, `outside evidence` |
 | **研究人群** | `computer science and related-program students` | 计算机科学及相关专业学生 | 专业范围称 `computer science and related programs`（Methods 明确含 software engineering, artificial intelligence, cybersecurity）；仅在转述原文献时沿用 `computing students`；禁用 `CS majors`, `IT students` |
@@ -73,7 +73,7 @@
 
 | 序号 | 原 `src/main.md` 混用写法 | 已统一为标准术语 | 涉及位置 | 状态 |
 | :---: | :--- | :--- | :--- | :---: |
-| 1 | `main AI tool` / `main tool` / `primary AI tool` / `primary tool` / `AI products` | 统一为 `primary AI tool`（泛称 `AI tool` / `AI tools`） | Abstract、Intro、Lit Review、RQ1、Methods、Results、Limitations、Conclusion | ✅ 已同步 |
+| 1 | `primary AI tool` / `primary tool` / `main AI tool` / `main tool` / `AI tool(s)` / `chatbot(s)` / `AI products` | 统一收窄为 `main AI`（锚定对象）与 `AI` / `generative AI`（泛称） | Abstract、Intro、Lit Review、RQ1、Methods、Results、Discussion、Limitations、Conclusion | ✅ 已同步 |
 | 2 | 标题 `Verification`；RQ2/RQ3 与 Table 4 注释混用 `information verification` / `verification frequency` | 构念名统一为 `information verification`（标题改为 `Information Verification`）；仅在指频率分数时用 `verification frequency`，Table 4 注释与表内口径一致 | Title、RQ2–RQ3、Figure 1、Results/Discussion 小标题、Table 4 Note | ✅ 已同步 |
 | 3 | `independent external sources` / `outside evidence` / `external materials` / `external evidence` | 统一为 `independent sources`（或 `independent evidence`） | Lit Review、Methods、Discussion、Limitations | ✅ 已同步 |
 | 4 | `expectation-confirmation framework` 与 `expectation-confirmation model` 混用 | 统一为 `expectation-confirmation model` | Intro | ✅ 已同步 |
